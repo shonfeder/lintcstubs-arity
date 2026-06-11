@@ -11,4 +11,4 @@
  (enabled_if
   (= %{system} linux))
  (action
-  (run ./test.sh %{bin:lintcstubs_arity_cmt})))
+  (run ./test.sh ./%{bin:lintcstubs_arity_cmt})))
